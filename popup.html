@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Tasks</h1>
+        </header>
+        
+        <form id="task-form" class="add-task-form">
+            <input type="text" id="task-input" placeholder="Add a task..." autocomplete="off">
+            <button type="submit" id="add-btn">Add</button>
+        </form>
+
+        <ul id="tasks" class="task-list">
+            <!-- Tasks will be injected here -->
+        </ul>
+
+        <footer>
+            <button id="clear-completed">Clear Completed</button>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
